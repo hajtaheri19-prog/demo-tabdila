@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "The main logo for the Sokhanvar application, a purple abstract icon.",
+      "imageUrl": "/lo.png",
+      "imageHint": "logo abstract"
+    }
+  ]
 }
